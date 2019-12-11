@@ -4,7 +4,7 @@
   - https://speakerdeck.com/knsg/get-your-data-from-facebook-at-code-for-myself
 
 ## Data Items
-- [Post](post) 
+- [Post]() 
 - [Picture & Movie]()
 - [Comment]()
 - [Like]()
