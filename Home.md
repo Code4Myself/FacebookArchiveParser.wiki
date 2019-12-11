@@ -11,7 +11,7 @@
 - [Friends]()
 - [Stories]()
 - [Follows & Followrs]()
-- [Message]()
+- [Message](Message)
 - [Group]()
 - [Event]()
 - [Profile]()
